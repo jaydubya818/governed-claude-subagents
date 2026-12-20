@@ -1,9 +1,9 @@
 # 🚀 Claude Code Sub-Agents Collection
 
-A comprehensive collection of **116 specialized AI sub-agents** optimized for Claude Code with parallel execution capabilities, enhanced communication protocols, and comprehensive quality assurance.
+A comprehensive collection of **108 specialized AI sub-agents** optimized for Claude Code with parallel execution capabilities, enhanced communication protocols, and comprehensive quality assurance.
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![Subagents](https://img.shields.io/badge/subagents-116-7057ff.svg)](#)
+[![Subagents](https://img.shields.io/badge/subagents-108-7057ff.svg)](#)
 [![Categories](https://img.shields.io/badge/categories-12-informational.svg)](#)
 [![Claude Code](https://img.shields.io/badge/for-Claude%20Code-D97757.svg)](https://claude.com/claude-code)
 
@@ -48,8 +48,8 @@ A comprehensive collection of **116 specialized AI sub-agents** optimized for Cl
 
 | Category | Count | Status |
 |----------|-------|--------|
-| 🎯 Orchestration & Management | 6 | ✅ Enhanced |
-| 🏗️ Development & Architecture | 30 | ✅ Enhanced |
+| 🎯 Orchestration & Management | 5 | ✅ Enhanced |
+| 🏗️ Development & Architecture | 24 | ✅ Enhanced |
 | 🎨 Design & UX | 7 | ✅ Enhanced |
 | 🔧 Quality Assurance & Testing | 15 | ✅ Enhanced |
 | 🔒 Security & Compliance | 4 | ✅ Enhanced |
@@ -60,7 +60,13 @@ A comprehensive collection of **116 specialized AI sub-agents** optimized for Cl
 | 📈 Marketing & Growth | 7 | ✅ Enhanced |
 | 🏢 Operations | 5 | ✅ Enhanced |
 | 🎭 Specialized & Utility | 9 | ✅ Enhanced |
-| **Total** | **116** | **100% Optimized** |
+| **Total** | **108** | **100% Optimized** |
+
+> **Note:** counts above are the top-level category directories (`orchestration/`, `development/`,
+> etc.), reproducible with `find <category>/ -name '*.md' | grep -v -i readme | wc -l`. The
+> `.claude/agents/` folder is a separate, differently-categorized installer copy with its own
+> (currently undeduplicated) file count — see [#5](https://github.com/jaydubya818/governed-claude-subagents/issues/5)
+> for the open question of reconciling the two.
 
 ## 🚀 Key Features
 
@@ -76,7 +82,7 @@ A comprehensive collection of **116 specialized AI sub-agents** optimized for Cl
 ```
 agents/
 ├── .claude/                    # Claude Code configuration
-│   ├── agents/                # All 116 optimized agents
+│   ├── agents/                # Installed agent definitions (see note below)
 │   ├── config.json           # Claude Code configuration
 │   └── optimization/         # Optimization settings
 ├── docs/                     # Documentation
@@ -165,7 +171,7 @@ All detailed documentation is available in the `docs/` directory:
 
 ---
 
-**🎉 Ready to use with 116 optimized agents featuring parallel execution, enhanced communication, and comprehensive quality assurance! 🚀**
+**🎉 Ready to use with 108 optimized agents featuring parallel execution, enhanced communication, and comprehensive quality assurance! 🚀**
 
 ---
 
